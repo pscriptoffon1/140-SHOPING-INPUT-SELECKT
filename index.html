@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>Document</title>
+</head>
+<style>
+    .a1 {
+        background-image: url(https://png.pngtree.com/thumb_back/fh260/background/20230618/pngtree-online-shopping-in-thailand-a-3d-rendering-for-social-media-and-image_3640795.jpg);
+        background-size: cover;
+    }
+
+    .a2 {
+        background-image: url(https://i.pinimg.com/originals/08/5e/0c/085e0c3fb41df693bf635877a964a78c.jpg);
+        background-size: cover;
+    }
+</style>
+
+<body>
+    <div class="container-fluid p-3">
+        <div class="row">
+
+            <!---->
+            <div class="col-9 a1 rounded-3">
+                <div class="row p-3">
+                    <div id="content" class="row">
+                        
+                    </div>
+                </div>
+            </div>
+            <div class="col-3 border border-4 rounded-3 a2" style="height: 690px;">
+                <div class="col-12">
+                    <h3 class="text-black">Search</h3>
+                </div><br><br>
+                <div class="col-12">
+                    <big style="font-family: cursive; color: rgb(145, 56, 228);">name of clothing:</big><br>
+                    <div class="input-group mb-3">
+                        <input id="name" oninput="searchPerson()" type="name" class="form-control"
+                            aria-label="Text input with segmented dropdown button">
+                        <label class="input-group-text" for="inputGroupSelect02">Options</label>
+                    </div>
+                </div><br><br>
+                <big style="font-family: cursive; color: rgb(145, 56, 228);">Choose clothing:</big><br>
+                <select id="sel1" class="col-12 rounded-3 p-2 border border-danger-subtle" onchange="f6()"
+                    name="clothing">
+                    <option value="all">all</option>
+                    <option value="t-shirt">T-shirt</option>
+                    <option value="shorts">Shorts</option>
+                    <option value="shirt">Shirt</option>
+                    <option value="pants">Pants</option>
+                    <option value="jacket">Jacket</option>
+                </select><br><br>
+                <big style="font-family: cursive; color: rgb(145, 56, 228);">Color:</big><br>
+                <select name="" class="col-12 rounded-3 p-2 border border-danger-subtle" onchange="f5()" id="sel2">
+                    <option value="all">all</option>
+                    <option value="red">red</option>
+                    <option value="green">green</option>
+                    <option value="yellow">yellow</option>
+                    <option value="black">black</option>
+                </select>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
+<script type="text/javascript" src="script.js"></script>
